@@ -197,10 +197,17 @@ footer { padding: 48px 0 64px; color: var(--muted); font-size: .85rem; }
 
 /* ---------- Board seats ---------- */
 .board { border: 1px solid var(--line); border-radius: 10px; padding: 14px; margin-bottom: 18px; }
-.seats { display: grid; grid-template-columns: repeat(6, 1fr); gap: 8px; margin-bottom: 12px; max-width: 260px; }
-.s { display: block; aspect-ratio: 1; border-radius: 50%; background: var(--line); }
+.board-head { margin: 0 0 10px; font-size: .88rem; }
+.seatlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.seatlist li { display: grid; grid-template-columns: 92px 1fr; gap: 10px; align-items: start; font-size: .84rem; }
+.seatlist .dots { display: flex; flex-wrap: wrap; gap: 4px; padding-top: 2px; }
+.seatlist b { display: block; }
+.seatlist small { display: block; color: var(--muted); font-size: .78rem; line-height: 1.4; }
+.s { display: block; width: 14px; height: 14px; border-radius: 50%; background: var(--line); flex: none; }
 .s.nh { background: var(--now); } .s.obs { background: var(--for); }
 .s.gov { background: var(--law); } .s.oth { background: var(--muted); opacity: .55; }
-.key { list-style: none; margin: 0; padding: 0; font-size: .82rem; }
-.key li { display: flex; align-items: center; gap: 8px; margin: 3px 0; }
-.key i { width: 12px; height: 12px; flex: none; }
+
+/* ---------- Callout + background sources ---------- */
+.callout { background: var(--sand); border-left: 4px solid var(--now); border-radius: 0 8px 8px 0; padding: 12px 16px; font-size: .95rem; margin: 0 0 1.1rem; }
+.callout strong { display: block; margin-bottom: 2px; }
+.c-bg { --c: var(--muted); }
